@@ -19,10 +19,10 @@ Italian; nothing Italian goes on disk here. The only exception is
 
 ## Out-of-repo material
 
-- Lab credentials: `~/portico-secrets/` (e.g. `prism-pw`, same password for
+- Lab credentials: `~/personal/portico-secrets/` (e.g. `prism-pw`, same password for
   Prism Central and Prism Element, user `admin`). Scripts read from there.
   Never copy, print, or log them. Never commit them.
-- **The lab itself**: `~/portico-secrets/portico-lab/` holds the scripts,
+- **The lab itself**: `~/personal/portico-secrets/portico-lab/` holds the scripts,
   the write-ups, the plans and the lab note of the history, symlinked
   into the checkout at the paths `.gitignore` lists. The lab is a borrowed company cluster: nothing that
   describes it goes on disk here. No addresses, VLANs, host or cluster
@@ -36,7 +36,7 @@ Italian; nothing Italian goes on disk here. The only exception is
 ## Platform baseline
 
 - Prism Central pc.7.6 and later, Projects 2.0 as the tenant primitive.
-- The lab's addresses and names: `~/portico-secrets/portico-lab/README.md`.
+- The lab's addresses and names: `~/personal/portico-secrets/portico-lab/README.md`.
 
 ## Security rules that shape the code
 
